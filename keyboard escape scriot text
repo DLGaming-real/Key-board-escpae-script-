@@ -1,0 +1,1 @@
+SCRIPT TEXT : loadstring(game:HttpGet("https://raw.githubusercontent.com/DLGaming-real/Keyboard-escape-hub-v1/main/script.lua"))()
